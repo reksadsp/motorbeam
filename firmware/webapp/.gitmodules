@@ -1,0 +1,6 @@
+[submodule "message-definitions"]
+	path = message-definitions
+	url = ../drumbeam-message-definitions
+[submodule "flatbuffers"]
+	path = flatbuffers-compiler
+	url = https://github.com/google/flatbuffers

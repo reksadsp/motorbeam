@@ -1,0 +1,25 @@
+.manual-page {
+  h1 {
+    @apply text-2xl font-light;
+  }
+  h2 {
+    @apply text-xl font-light;
+  }
+  h3 {
+    @apply text-lg font-light;
+  }
+
+  ul {
+    @apply list-inside list-disc;
+  }
+  &:not(input):not(textarea):not([contenteditable="true"]) {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+  }
+
+  p {
+    @apply my-4;
+  }
+}

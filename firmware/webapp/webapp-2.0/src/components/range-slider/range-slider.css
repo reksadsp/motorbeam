@@ -1,0 +1,83 @@
+.double-slider {
+  @apply border-2 border-secondary bg-transparent;
+}
+
+.double-slider,
+.double-slider .range-slider__range,
+.double-slider .range-slider__thumb[data-lower],
+.double-slider .range-slider__thumb[data-upper] {
+  @apply h-12;
+}
+
+.double-slider,
+.double-slider .range-slider__thumb[data-lower],
+.double-slider .range-slider__thumb[data-upper] {
+  @apply rounded-3xl;
+}
+
+.double-slider .range-slider__thumb[data-lower],
+.double-slider .range-slider__thumb[data-upper] {
+  @apply w-12;
+}
+
+.double-slider .range-slider__thumb[data-upper]:after,
+.double-slider .range-slider__thumb[data-lower]:after {
+  content: attr(aria-valuenow);
+  @apply grid scale-[0.80] place-items-center rounded-3xl bg-secondary text-xl text-secondary;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.double-slider.one-sided .range-slider__thumb[data-lower]:after {
+  display: none;
+  content: "";
+}
+
+.double-slider .range-slider__range,
+.double-slider .range-slider__thumb[data-lower],
+.double-slider .range-slider__thumb[data-upper] {
+  @apply bg-secondary;
+}
+
+.single-slider {
+  @apply border-2 border-secondary bg-transparent;
+}
+
+.single-slider,
+.single-slider .range-slider__range,
+.single-slider .range-slider__thumb[data-lower],
+.single-slider .range-slider__thumb[data-upper] {
+  @apply h-12;
+}
+
+.single-slider,
+.single-slider .range-slider__thumb[data-lower],
+.single-slider.range-slider__thumb[data-upper] {
+  @apply rounded-3xl;
+}
+
+.single-slider .range-slider__thumb[data-lower],
+.single-slider .range-slider__thumb[data-upper] {
+  @apply w-12;
+}
+
+.single-slider .range-slider__thumb[data-upper]:after,
+.single-slider .range-slider__thumb[data-lower]:after {
+  content: attr(aria-valuenow);
+  @apply grid scale-[0.80] place-items-center rounded-3xl bg-secondary text-xl text-secondary;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.single-slider .range-slider__thumb[data-lower]:after {
+  display: none;
+  content: "";
+}
+
+.single-slider .range-slider__range,
+.single-slider .range-slider__thumb[data-lower],
+.single-slider .range-slider__thumb[data-upper] {
+  @apply bg-secondary;
+}

@@ -1,0 +1,138 @@
+table fbPreset {
+    index:short = 5; //not used yet
+    chokeactive: bool;
+    chokenote:short;
+    chokecc: short;
+    chokech: short;
+    sendchokenote: bool;
+    sendchokepb: bool;
+    sendchokecc: bool;
+    chokecolor: string;
+    fbsegments:[fbSegment];
+    spacing: short;
+    name: string;
+    rootNote: short;
+    scaleName: string;
+    trigactive: bool;
+    trignote: short;
+    trigch: short;
+    animation: short;
+   
+}
+
+table fbSegment {
+
+    note: short;
+    cc: short;
+    ch: short;
+    sendcc: bool;
+    startIdx: short;
+    width: short;
+    col_front: string;
+    col_back: string;
+    velo_min: short;
+    velo_max: short;
+    velo_curve: short;
+    noteLength: short;
+    cc_min: short;
+    cc_max: short;
+    cc_curve: short;
+}
+
+struct Request {
+    state: bool;
+}
+
+table Bank{
+    presets:[fbPreset];
+}
+
+table UpdatePreset {
+    presetIndex: short;
+    bankIndex: short;
+    preset: fbPreset;
+}
+
+struct Response {
+    state: bool;
+}
+struct SaveRequest{
+     state: bool;
+}
+
+struct saveIndividualPreset{
+    presetIndex: short;
+    bankIndex: short;
+}
+
+struct saveAllPresets{
+    state: bool;
+}
+
+struct PresetRequest{
+    state: bool;
+}
+
+table PresetResponse{
+    preset: fbPreset;
+}
+
+table BankResponse{
+    banks:[Bank];
+}
+
+struct PresetAndBankSelect{
+    presetIndex: short;
+    bankIndex: short;
+}
+
+table GlobalSettings{
+    sensitivity: short;
+    brightnessfront: short;
+    brightnessback: short;
+    sendnote: bool;
+    wifiname: string;
+    wifipass: string;
+    midiname: string;
+    trigthreshold: short;
+    receiveprogchange: bool;
+    usbtotrs: bool;
+    trstousb: bool;
+    trstotrs: bool;
+    progchangech: short;
+    chokethreshold: short;
+}
+
+
+struct deletePreset{
+    presetIndex: short;
+    bankIndex: short;
+}
+
+
+struct HitResponse{
+    segmentIndex: short;
+}
+
+
+union AnyMessage { 
+Request,
+Response, 
+fbPreset, 
+SaveRequest, 
+PresetRequest, 
+BankResponse, 
+PresetAndBankSelect, 
+HitResponse, 
+deletePreset, 
+GlobalSettings,
+UpdatePreset,
+saveIndividualPreset,
+saveAllPresets,
+}
+
+table Message {
+    content: AnyMessage;
+}
+
+root_type Message;

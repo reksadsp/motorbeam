@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@components/*": ["./src/components/*"],
+      "@constants": ["./src/constants"],
+      "@lib": ["./src/lib"],
+      "@models/*": ["./src/models/*"],
+      "@stores/*": ["./src/stores/*"]
+    }
+  }
+}

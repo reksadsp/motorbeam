@@ -1,0 +1,12 @@
+# Name,   Type, SubType, Offset,  Size, Flags
+# Note: if you have increased the bootloader size, make sure to update the offsets to avoid overlap
+# !! Dont change partition table without adjusting tinyuf2 bootloader. partition tables need to be the same !!
+
+nvs,      data, nvs,            ,  272K,
+otadata,  data, ota,            ,  8K,
+phy_init, data, phy,            ,  4K,
+ota_0,    app,  ota_0,   0x50000,  2M,
+storage,  data, spiffs,  0x250000, 1M,
+uf2,      app,  factory, 0x350000, 256K,
+coredump, data, coredump,,         64K
+

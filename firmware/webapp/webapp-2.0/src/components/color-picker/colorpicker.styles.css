@@ -1,0 +1,40 @@
+.color-picker.react-colorful {
+  height: 100%;
+  width: 100%;
+}
+
+.color-picker .react-colorful__saturation {
+  display: none;
+}
+
+.color-picker .react-colorful__hue {
+  border-radius: 0.6rem;
+  height: 2rem;
+}
+
+.color-picker .react-colorful__hue-pointer {
+  aspect-ratio: 2;
+  border-radius: 0.45rem;
+  border: 2px solid #cbcbcb;
+  width: 2.25rem;
+  height: 105%;
+  transition:
+    width 0.1s ease-in-out,
+    height 0.1s ease-in-out;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.color-picker .react-colorful__hue-pointer:hover {
+  cursor: grab;
+}
+
+.color-picker .react-colorful__hue-pointer:active {
+  width: 2.5rem;
+  height: 110%;
+  cursor: grabbing;
+}
+
+.color-picker .react-colorful__pointer-fill {
+  border-radius: 0rem;
+}

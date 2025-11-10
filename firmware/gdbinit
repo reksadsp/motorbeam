@@ -1,0 +1,7 @@
+set mem inaccessible-by-default off
+#mon reset halt
+maintenance flush register-cache
+set remote hardware-watchpoint-limit 2
+#gdb_memory_map disable
+
+

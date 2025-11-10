@@ -1,0 +1,22 @@
+## IDF Component Manager Manifest File
+dependencies:
+  # Required IDF version
+  idf:
+    version: ">=4.1.0"
+  # espressif/usb_stream
+  espressif/usb_stream:
+    version: ">=1.0.5"
+  # espressif/esp_tinyusb
+  espressif/esp_tinyusb: 
+    version: "*"
+  # espressif/esp32_s3_usb_otg
+  espressif/mdns: 
+    version: "^1.2.2"
+
+  # chmorgan/esp-audio-player:
+  # chmorgan/esp-audio-player: '*'
+  # espressif/usb_host/uac: 
+  # espressif/usb_host_uac: '*'
+  # usb_host_uac for apple DAC:
+  # esp32_usb_host_uac_apple:
+  #  git: https://github.com/netham45/esp32s3_usb_host_uac_apple.git
